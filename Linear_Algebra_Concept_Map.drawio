@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Linear Algebra Concept Map">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Top -->
+        <mxCell id="A" value="Systems of Linear Equations&#10;A collection of equations solved simultaneously" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="40" width="420" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="B" value="Ax = b&#10;Matrix form where A = coefficients, x = variables, b = constants" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="130" width="420" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Second Row -->
+        <mxCell id="C" value="REF / RREF&#10;Row operations used to identify pivot positions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="200" y="260" width="330" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="D" value="Rank&#10;Number of pivot positions&#10;= number of linearly independent columns" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="750" y="260" width="330" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Decision -->
+        <mxCell id="E" value="Type of Solution&#10;Determined by rank and consistency" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFE0B2;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="380" width="260" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Solutions -->
+        <mxCell id="F" value="No Solution&#10;System is inconsistent" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="200" y="520" width="260" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="G" value="Unique Solution&#10;Rank = number of variables&#10;No free variables" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="520" width="260" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="H" value="Infinite Solutions&#10;Rank < number of variables&#10;Free variables exist" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="520" width="260" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- Bottom Concepts -->
+        <mxCell id="I" value="Matrix Inverse&#10;A⁻¹ exists if AA⁻¹ = I&#10;Requires square matrix & full rank" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="80" y="660" width="280" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="J" value="Linear Independence&#10;Only trivial solution to&#10;c₁v₁ + ... + cₙvₙ = 0" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="450" y="660" width="280" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="K" value="Linear Combinations&#10;Scalar multiples of vectors added together" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F7FA;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="660" width="280" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="L" value="Homogeneous System (Ax = 0)&#10;Always has trivial solution&#10;Non-trivial solution implies dependence" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="660" width="300" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e1" edge="1" parent="1" source="A" target="B" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e2" edge="1" parent="1" source="B" target="C" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e3" edge="1" parent="1" source="B" target="D" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e4" edge="1" parent="1" source="D" target="E" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e5" edge="1" parent="1" source="E" target="F" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+        <mxCell id="e6" edge="1" parent="1" source="E" target="G" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+        <mxCell id="e7" edge="1" parent="1" source="E" target="H" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+
+        <mxCell id="e8" edge="1" parent="1" source="G" target="I" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+        <mxCell id="e9" edge="1" parent="1" source="I" target="J" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+        <mxCell id="e10" edge="1" parent="1" source="J" target="D" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+        <mxCell id="e11" edge="1" parent="1" source="K" target="J" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+        <mxCell id="e12" edge="1" parent="1" source="L" target="H" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;"/>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
